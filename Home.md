@@ -1,4 +1,4 @@
-Welcome to the BPMspace-Wiki wiki!
+# BPMspace Wiki
 * [[How to Setup]]
 * [[How to contribute in BPMspace Projects]]
 * [[How to use GitHub in BPMspace Projects]]
