@@ -8,6 +8,6 @@ Welcome to the BPMspace-Wiki wiki!
     * [[Testing & Release]]
         * [[Test Environment]]
         * [[Live Environment (after Change)]]
-* [[LIAM wiki]]
+* [[LIAM Wiki]]
 * [[EduMS Wiki]]
 * [[SQMS Wiki]]
