@@ -13,7 +13,7 @@ Avoid using underscores even if the system allows it, except where noted in this
 * Don’t use prefixes and abbreviations in Table names
 * use CamelCase in Table names
 * For table names, underscores should not be used
-* n:m tables (Junction a.k.a Intersection Tables) should be named by concatenating the names of the tables
+* n:m tables (Junction/Intersection Tables) should be named by concatenating the names of the tables
    
 ## columns
 
