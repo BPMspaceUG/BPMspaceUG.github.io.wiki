@@ -4,6 +4,7 @@
 * [[How to use GitHub in BPMspace Projects]]
 * [[Coding Rules in BPMspace Projects]]
     * [[Security first]]
+    * [[mysql Naming Conventions]]
     * [[Structur]]
     * [[Testing & Release]]
         * [[Test Environment]]
